@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, KAROL SOFIA DAVILA SANCHEZ
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
@@ -159,6 +159,9 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/4d4c8fd35ecb4fa19491d29dca44240f)
 
 ## Fase 2. Clonar el código fuente
+<img width="1532" height="772" alt="image" src="https://github.com/user-attachments/assets/ed37b6c4-2d9f-4c51-90a6-1bd56e2ae345" />
+descargue el archivo.md lo subi a mi respostirotios y cambie para que tuviera mi nombre 
+
 
 ### Paso 2.1. Clonar el repositorio
 
@@ -188,6 +191,8 @@ ecored-oracle/
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
 ## Fase 3. Configurar la conexión a Oracle
+<img width="1396" height="802" alt="image" src="https://github.com/user-attachments/assets/4005334f-de8a-4baa-91a2-dad2ec06d9dd" />
+
 
 ### Paso 3.1. Obtener la cadena de conexión
 
@@ -197,7 +202,9 @@ En la instancia de OCI, selecciona **Database connection**. En **TLS authenticat
 
 ```powershell
 Copy-Item .env.example .env
+
 ```
+<img width="302" height="250" alt="image" src="https://github.com/user-attachments/assets/8f358e70-9257-4fd4-99cf-4c6dc41f4529" />
 
 Abre `.env` y reemplaza los valores de ejemplo:
 
@@ -217,18 +224,22 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+<img width="1382" height="770" alt="image" src="https://github.com/user-attachments/assets/0943593b-9a64-46a2-9871-b811196b7e78" />
+
 
 ### Paso 4.2. Ejecutar el backend
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="1190" height="353" alt="image" src="https://github.com/user-attachments/assets/4ed6c94f-6cec-49d0-8f9f-a37f80261330" />
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
+<img width="1525" height="817" alt="image" src="https://github.com/user-attachments/assets/b5e75ca7-b28b-463c-97fc-f0aaf77aaf28" />
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
