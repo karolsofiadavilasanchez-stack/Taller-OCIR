@@ -255,6 +255,8 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Sector | Reciclaje |
 
 Pulsa **Guardar empresa**.
+<img width="1527" height="775" alt="image" src="https://github.com/user-attachments/assets/8c7eb2a9-456c-4342-bbc2-46dcf638b53e" />
+<img width="1535" height="811" alt="image" src="https://github.com/user-attachments/assets/6ed40fe9-01e2-4444-9365-425d7800da05" />
 
 ### Paso 4.4. Registrar un material
 
@@ -269,6 +271,7 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="727" height="653" alt="image" src="https://github.com/user-attachments/assets/87cbe50d-84d7-44a9-8f34-b89a47e13daa" />
 
 ### Paso 4.5. Verificar la información en Oracle
 
@@ -278,6 +281,7 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1535" height="813" alt="image" src="https://github.com/user-attachments/assets/5206f458-4b70-4fa7-a23d-4a8a78dce489" />
 
 Comprueba la relación entre ambas tablas:
 
@@ -286,6 +290,7 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1530" height="806" alt="image" src="https://github.com/user-attachments/assets/938f329a-75b1-43bf-a877-1cf5467c30fc" />
 
 Detén el backend con `Ctrl+C`.
 
@@ -318,6 +323,8 @@ docker images
 ```
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
+<img width="1432" height="810" alt="image" src="https://github.com/user-attachments/assets/0d41f4e3-b00f-43d9-9d5f-9cbc5f8e5e2d" />
+<img width="1342" height="717" alt="image" src="https://github.com/user-attachments/assets/660c9969-be26-4998-b8bf-0f0670c6a71d" />
 
 ### Paso 5.3. Ejecutar el contenedor
 
@@ -332,6 +339,8 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
 ### Paso 5.5. Comprobar la persistencia de los datos
+<img width="1535" height="315" alt="image" src="https://github.com/user-attachments/assets/3f0c49b8-546d-46a5-b100-b160341f8f91" />
+<img width="1526" height="792" alt="image" src="https://github.com/user-attachments/assets/b5d2f828-d84a-49db-a218-0c18df06439c" />
 
 ```powershell
 docker stop ecored-container
